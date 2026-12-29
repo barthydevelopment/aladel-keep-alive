@@ -2,8 +2,8 @@ name: Supabase Keep Alive
 
 on:
   schedule:
-    # يقوم بتشغيل الأمر كل 3 أيام في الساعة 12 منتصف الليل
-    - cron: '0 0 */3 * *'
+    # تشغيل الأمر كل ٦ ساعات
+    - cron: '0 */6 * * *'
   workflow_dispatch: # للسماح بتشغيله يدوياً للتجربة
 
 jobs:
